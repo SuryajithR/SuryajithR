@@ -68,8 +68,6 @@
  </p>
 <hr>
 
-<p align="center"> <img src="https://komarev.com/ghpvc/?username=suryajithr&label=Profile%20views&color=1F222E&style=for-the-badge&logo=profile&logoColor=black" alt="suryajithr" /> </p>
-
 <h3 align="center">Connect with me: </h3> 
 <p align="center">
 <a href="https://www.linkedin.com/in/suryajithr/" target="_blank"><img src="https://img.shields.io/badge/linkedin-7cebf5?&style=for-the-badge&logo=linkedin&logoColor=black"></a>
@@ -79,3 +77,5 @@
 <a href="https://stackoverflow.com/users/YOUR_USER_ID/YOUR_USERNAME" target="_blank"><img src="https://img.shields.io/badge/Stack%20Overflow-7cebf5?style=for-the-badge&logo=stackoverflow&logoColor=black" alt="Stack Overflow"></a>
 <a href="mailto:suryajithr98@gmail.com"><img src="https://img.shields.io/badge/SEND%20MAIL-7cebf5?&style=for-the-badge&logo=MAIL.RU&logoColor=black"></a>
 </p>
+<hr>
+<p align="center"> <img src="https://komarev.com/ghpvc/?username=suryajithr&label=Profile%20views&color=1F222E&style=for-the-badge&logo=profile&logoColor=black" alt="suryajithr" /> </p>
